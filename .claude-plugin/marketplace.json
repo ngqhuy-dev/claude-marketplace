@@ -16,7 +16,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/flutter/agent-plugins.git",
-        "sha": "e5a88d2be19cbf7ba1ef974375e5846492aca2ac"
+        "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02"
       }
     },
     {
@@ -65,7 +65,7 @@
         "source": "git-subdir",
         "url": "https://github.com/anthropics/knowledge-work-plugins.git",
         "path": "engineering",
-        "sha": "02717ef04446b6ef5aa4b8af15bb536d79f42ed0"
+        "sha": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25"
       }
     },
     {
@@ -77,7 +77,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/anthropics/skills.git",
-        "sha": "2c5958ecac7cee2b583967a2c4981d0f4a75c579"
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "strict": false,
       "skills": ["./skills/docx", "./skills/xlsx", "./skills/pptx", "./skills/pdf"]
@@ -91,7 +91,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/anthropics/skills.git",
-        "sha": "2c5958ecac7cee2b583967a2c4981d0f4a75c579"
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
       },
       "strict": false,
       "skills": ["./skills/skill-creator"]
@@ -117,7 +117,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/postmanlabs/postman-plugin.git",
-        "sha": "613f738902007da7b02aed8565cbc527e5af54ca"
+        "sha": "1a8c4a58fae12161d9a1ddc55f0f4ffdc7abc2ff"
       }
     },
     {
